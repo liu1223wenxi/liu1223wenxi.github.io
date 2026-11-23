@@ -231,12 +231,12 @@ a { color: var(--green); text-underline-offset: 0.24em; }
 }
 
 .feature-button:hover { background: var(--accent-hover); }
-.service, .research-list, .project-list, .education, .teaching { margin-top: clamp(1.6rem, 4vw, 2.5rem); }
+.service, .research-list, .project-list, .education, .about-activities { margin-top: clamp(1.6rem, 4vw, 2.5rem); }
 .page h3 { font-size: clamp(1.45rem, 3vw, 1.9rem); letter-spacing: -0.025em; }
-.service-list, .project-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.85rem; }
+.service-list, .project-list, .about-activities { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.85rem; }
 .service-list { margin-top: 0.85rem; }
 
-.service-item, .project-item {
+.service-item, .project-item, .activity-card {
   height: 100%;
   padding: clamp(0.8rem, 2vw, 1.25rem);
   border: 1px solid var(--line);
@@ -257,7 +257,7 @@ a { color: var(--green); text-underline-offset: 0.24em; }
 .service-item:hover h4 { text-decoration: underline; }
 .service-item img { display: block; }
 .service-item h4 { font-size: 1.38rem; }
-.service-item p, .project-item p, .research-list p, .teaching p { margin-top: 0.4rem; color: var(--muted); }
+.service-item p, .project-item p, .research-list p, .activity-card p { margin-top: 0.4rem; color: var(--muted); }
 .research-list li { padding-block: 1rem; border-top: 1px solid var(--line); }
 .research-list p { max-width: 58ch; }
 
@@ -293,6 +293,7 @@ a { color: var(--green); text-underline-offset: 0.24em; }
 
 .timeline-item h4 { color: var(--ink); font: 650 1rem/1.35 var(--body); }
 .timeline-item p, .period { color: var(--muted); font-size: 0.875rem; }
+.degree-research { margin-top: 0.3rem; }
 .period { font-variant-numeric: tabular-nums; }
 .profile-link { display: inline-block; margin-top: 0.9rem; text-decoration-color: var(--blue); }
 
@@ -328,7 +329,7 @@ a { color: var(--green); text-underline-offset: 0.24em; }
   .navbar-list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); padding: 0; }
   .navbar-link { padding-inline: 0.04rem; font-size: 0.875rem; text-align: center; }
   .navbar-link:focus-visible { outline-offset: -4px; }
-  .service-list, .project-list, .timeline-item { grid-template-columns: 1fr; }
+  .service-list, .project-list, .about-activities, .timeline-item { grid-template-columns: 1fr; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
