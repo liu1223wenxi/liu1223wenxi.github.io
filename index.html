@@ -8,101 +8,162 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..650&amp;family=Source+Serif+4:opsz,wght@8..60,400..600&amp;display=swap">
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <script src="./assets/js/script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
   <div class="site-layout" id="top">
-    <header class="site-index">
-      <div class="index-inner">
-        <h1 class="site-name">Wenxi <span>Liu</span></h1>
-        <p class="site-intro">Operations research, machine learning, and control.</p>
-        <nav class="index-nav" aria-label="Main navigation">
-          <a href="#projects">
-            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="m12 3 9 4.5-9 4.5-9-4.5L12 3ZM3 12l9 4.5 9-4.5M3 16.5l9 4.5 9-4.5"/>
-            </svg>
-            Projects
-          </a>
-          <a href="#education">
-            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M12 7v14M3 4h4a5 5 0 0 1 5 5 5 5 0 0 1 5-5h4v14h-4a5 5 0 0 0-5 3 5 5 0 0 0-5-3H3V4Z"/>
-            </svg>
-            Education
-          </a>
-          <a href="#about">
-            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <circle cx="12" cy="7" r="3.5"/>
-              <path d="M5 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2"/>
-            </svg>
-            About
-          </a>
-          <a href="#contact">
-            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <rect x="3" y="5" width="18" height="14" rx="2"/>
-              <path d="m3.5 7 8.5 6 8.5-6"/>
-            </svg>
-            Contact
-          </a>
-        </nav>
+    <!-- Profile sidebar and content panels adapted from vCard by codewithsadee. -->
+    <aside class="sidebar" aria-label="Profile">
+      <div class="sidebar-info">
+        <div class="avatar-box" aria-hidden="true">WL</div>
+        <div class="info-content">
+          <h1 class="name">Wenxi Liu</h1>
+          <p class="role">Operations Research</p>
+        </div>
       </div>
-    </header>
 
-    <main id="main-content" tabindex="-1">
-      <section class="featured" aria-labelledby="featured-title">
-        <p class="section-label">Research interests</p>
-        <h2 id="featured-title">Machine Learning for Healthcare</h2>
-        <p class="featured-summary">I’m interested in using machine learning and optimization for medical image reconstruction and healthcare data analysis.</p>
-        <a class="feature-button" href="#projects">View projects</a>
-      </section>
-
-      <section class="education" id="education" aria-labelledby="education-title">
-        <h2 id="education-title">Education</h2>
-        <ul class="education-list">
-          <li class="education-entry">
-            <h3>Doctoral studies in Operations Research</h3>
-          </li>
-          <li class="education-entry">
+      <details class="sidebar-details" open>
+        <summary>Profile details</summary>
+        <ul class="contacts-list">
+          <li class="contact-item">
+            <span class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M10 13a4 4 0 0 0 6 .4l4-4a4 4 0 0 0-5.7-5.7l-2.2 2.2m1.9 5.1a4 4 0 0 0-6-.4l-4 4a4 4 0 0 0 5.7 5.7l2.2-2.2"/>
+              </svg>
+            </span>
             <div>
-              <h3>M.S. studies in Aerospace Engineering</h3>
-              <p>Florida Institute of Technology</p>
+              <p class="contact-title">GitHub</p>
+              <a class="contact-link" href="https://github.com/liu1223wenxi">@liu1223wenxi</a>
             </div>
-            <span class="education-period">2023–2025</span>
           </li>
-          <li class="education-entry">
+          <li class="contact-item">
+            <span class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false">
+                <path d="M12 7v14M3 4h4a5 5 0 0 1 5 5 5 5 0 0 1 5-5h4v14h-4a5 5 0 0 0-5 3 5 5 0 0 0-5-3H3V4Z"/>
+              </svg>
+            </span>
             <div>
-              <h3>B.S. in Aerospace Engineering</h3>
-              <p>Florida Institute of Technology</p>
+              <p class="contact-title">Background</p>
+              <a class="contact-link" href="#education">Aerospace Engineering</a>
             </div>
-            <time class="education-period" datetime="2023-05">May 2023</time>
           </li>
         </ul>
-      </section>
+      </details>
+    </aside>
 
-      <section class="projects" id="projects" aria-labelledby="projects-title">
-        <h2 id="projects-title">Projects</h2>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <nav class="navbar" aria-label="Main navigation">
+        <ul class="navbar-list">
+          <li><a class="navbar-link" href="#home" data-nav-link>Home</a></li>
+          <li><a class="navbar-link" href="#research" data-nav-link>Research</a></li>
+          <li><a class="navbar-link" href="#projects" data-nav-link>Projects</a></li>
+          <li><a class="navbar-link" href="#about" data-nav-link>About</a></li>
+          <li><a class="navbar-link" href="#contact" data-nav-link>Contact</a></li>
+        </ul>
+      </nav>
+
+      <article class="page" id="home" data-page aria-labelledby="home-title">
+        <header class="page-intro">
+          <p class="section-label">Research interests</p>
+          <h2 class="home-title" id="home-title">Machine Learning for Healthcare</h2>
+          <p>I’m interested in using machine learning and optimization for medical image reconstruction and healthcare data analysis.</p>
+          <a class="feature-button" href="#research">Explore research</a>
+        </header>
+
+        <section class="service" aria-labelledby="work-title">
+          <h3 id="work-title">Research and Projects</h3>
+          <ul class="service-list">
+            <li>
+              <a class="service-item" href="#research">
+                <img src="./assets/images/icon-design.svg" width="38" height="38" alt="">
+                <div>
+                  <h4>Research</h4>
+                  <p>Machine learning and optimization for medical imaging and healthcare data.</p>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a class="service-item" href="#projects">
+                <img src="./assets/images/icon-dev.svg" width="38" height="38" alt="">
+                <div>
+                  <h4>Projects</h4>
+                  <p>Model predictive control and sensor-based state estimation in robotics.</p>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+      <article class="page" id="research" data-page aria-labelledby="research-title">
+        <header class="page-intro">
+          <h2 class="article-title" id="research-title">Research</h2>
+          <p>My research interests bring together operations research, machine learning, and control.</p>
+        </header>
+        <ul class="research-list">
+          <li>
+            <h3>Medical Image Reconstruction</h3>
+            <p>I’m interested in how learning-based models and mathematical optimization can be used together for image reconstruction.</p>
+          </li>
+          <li>
+            <h3>Healthcare Data Analysis</h3>
+            <p>I’m interested in using data-driven models to analyze healthcare data and support decision-making.</p>
+          </li>
+        </ul>
+      </article>
+
+      <article class="page" id="projects" data-page aria-labelledby="projects-title">
+        <header class="page-intro">
+          <h2 class="article-title" id="projects-title">Projects</h2>
+          <p>Selected work from my background in aerospace engineering and robotics.</p>
+        </header>
         <div class="project-list">
-          <article class="project">
+          <section class="project-item">
             <h3>Learning-Based Model Predictive Control</h3>
             <p>Combined neural-network system identification with model predictive control for quadrotors and evaluated the controller in simulation and lab experiments.</p>
-          </article>
-          <article class="project">
+          </section>
+          <section class="project-item">
             <h3>Sensor-Based State Estimation</h3>
             <p>Developed learning-based models to estimate navigation states from recorded sensor data and tested the models in simulated environments.</p>
-          </article>
+          </section>
         </div>
-      </section>
+      </article>
 
-      <div class="details">
-        <section id="about" aria-labelledby="about-title">
-          <h2 id="about-title">About</h2>
-          <p>My background is in aerospace engineering, with research experience in control and robotics. At Florida Tech, I supported courses in Control Systems and Space Vehicle Control as a graduate teaching assistant.</p>
+      <article class="page" id="about" data-page aria-labelledby="about-title">
+        <header class="page-intro">
+          <h2 class="article-title" id="about-title">About</h2>
+          <p>My background is in aerospace engineering, with research experience in control and robotics.</p>
+        </header>
+        <section class="education" id="education" aria-labelledby="education-title">
+          <h3 id="education-title">Education</h3>
+          <ul class="timeline-list">
+            <li class="timeline-item">
+              <h4>Doctoral studies in Operations Research</h4>
+            </li>
+            <li class="timeline-item">
+              <div><h4>M.S. studies in Aerospace Engineering</h4><p>Florida Institute of Technology</p></div>
+              <span class="period">2023–2025</span>
+            </li>
+            <li class="timeline-item">
+              <div><h4>B.S. in Aerospace Engineering</h4><p>Florida Institute of Technology</p></div>
+              <time class="period" datetime="2023-05">May 2023</time>
+            </li>
+          </ul>
         </section>
-        <section id="contact" aria-labelledby="contact-title">
-          <h2 id="contact-title">Contact</h2>
-          <a class="profile-link" href="https://github.com/liu1223wenxi">GitHub profile</a>
+        <section class="teaching" aria-labelledby="teaching-title">
+          <h3 id="teaching-title">Teaching</h3>
+          <p>At Florida Tech, I supported Control Systems and Space Vehicle Control courses as a graduate teaching assistant.</p>
         </section>
-      </div>
+      </article>
+
+      <article class="page" id="contact" data-page aria-labelledby="contact-title">
+        <header class="page-intro">
+          <h2 class="article-title" id="contact-title">Contact</h2>
+          <a class="profile-link" href="https://github.com/liu1223wenxi">GitHub profile · @liu1223wenxi</a>
+        </header>
+      </article>
     </main>
   </div>
 </body>
