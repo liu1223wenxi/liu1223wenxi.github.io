@@ -286,6 +286,14 @@ a { color: var(--ink); text-underline-offset: 0.24em; }
 .project-preview { display: block; width: 100%; height: auto; border-bottom: 1px solid var(--line); }
 .project-copy { padding: clamp(1rem, 2vw, 1.3rem); }
 .project-copy a { display: inline-block; margin-top: 0.8rem; }
+.project-with-repo { position: relative; }
+.project-repo::after { content: ""; position: absolute; inset: 0; border-radius: 0.85rem; }
+.project-repo:is(:hover, :focus-visible)::after { box-shadow: inset 0 0 0 2px var(--blue); }
+.project-figure-link { position: relative; margin-inline-start: 0.6rem; }
+.reader-preview-link { display: block; }
+.reader-preview-link:focus-visible { outline-offset: -3px; }
+.screenshot-credit { display: block; margin-top: 0.85rem; color: var(--muted); }
+.screenshot-credit a { display: inline; margin: 0; }
 
 .education {
   padding: clamp(1rem, 3vw, 1.55rem);

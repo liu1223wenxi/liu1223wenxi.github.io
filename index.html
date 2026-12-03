@@ -89,7 +89,7 @@
                 <img src="./assets/images/icon-dev.svg" width="38" height="38" alt="">
                 <div>
                   <h4>Projects</h4>
-                  <p>How robots coordinate in a shared space, and how to translate motion-tracking data between coordinate frames.</p>
+                  <p>Robot coordination, a desktop reader for scientific papers, and a MATLAB tool for motion tracking.</p>
                 </div>
               </a>
             </li>
@@ -156,12 +156,23 @@
           <h2 class="article-title" id="projects-title">Projects</h2>
         </header>
         <div class="project-list">
-          <section class="project-item">
+          <section class="project-item project-with-repo">
             <img class="project-preview" src="./assets/images/pogema-map-and-graph.png" width="1400" height="800" alt="The same 24 robots shown on a warehouse grid and as a graph. Each edge joins two robots within communication range.">
             <div class="project-copy">
               <h3>Robot Coordination in POGEMA</h3>
               <p>When should a robot wait in a crowded aisle? I compared models that predict a planner’s next move for each of 24 robots. In one test run, a graph neural network identified 62% of the planner’s wait decisions, compared with 46% for a model using only local observations.</p>
-              <a href="./assets/images/pogema-map-and-graph.png">View the map and graph at full size</a>
+              <a class="project-repo" href="https://github.com/liu1223wenxi/pogema-gcn" aria-label="View Robot Coordination in POGEMA on GitHub">View on GitHub</a>
+              <a class="project-figure-link" href="./assets/images/pogema-map-and-graph.png">View full-size figure</a>
+            </div>
+          </section>
+          <section class="project-item">
+            <a class="reader-preview-link" href="./assets/images/scientific-reader.png" aria-label="View the full-size Scientific Reader screenshot">
+              <img class="project-preview" src="./assets/images/scientific-reader.png" width="1270" height="850" alt="Scientific Reader shows a highlighted paragraph on PDF page 2. The Now reading bar shows the selected sentence and playback controls.">
+            </a>
+            <div class="project-copy">
+              <h3>Scientific Reader</h3>
+              <p>I built a Windows app that reads scientific papers aloud while keeping the original PDF in view. Click a paragraph to start there, or follow the highlight as the reader moves through the paper.</p>
+              <small class="screenshot-credit">Paper shown: <a href="https://doi.org/10.3390/cancers14102530">Martens et al. (2022)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</small>
             </div>
           </section>
           <section class="project-item">
