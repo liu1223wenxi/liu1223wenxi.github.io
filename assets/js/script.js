@@ -7,7 +7,8 @@ const profileDetails = document.querySelector('.sidebar-details');
 let currentPage;
 
 function showPageForHash() {
-  const target = document.getElementById(window.location.hash.slice(1));
+  const hash = window.location.hash.slice(1);
+  const target = document.getElementById(hash === 'research' ? 'publications' : hash);
   const targetPage = target?.closest('[data-page]');
 
   // Skip links and other anchors outside the panels leave the current panel open.

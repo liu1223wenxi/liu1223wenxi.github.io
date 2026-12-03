@@ -57,7 +57,7 @@
       <nav class="navbar" aria-label="Main navigation">
         <ul class="navbar-list">
           <li><a class="navbar-link" href="#home" data-nav-link>Home</a></li>
-          <li><a class="navbar-link" href="#research" data-nav-link>Research</a></li>
+          <li><a class="navbar-link" href="#publications" data-nav-link>Publications</a></li>
           <li><a class="navbar-link" href="#projects" data-nav-link>Projects</a></li>
           <li><a class="navbar-link" href="#about" data-nav-link>About</a></li>
           <li><a class="navbar-link" href="#contact" data-nav-link>Contact</a></li>
@@ -69,18 +69,18 @@
           <p class="section-label">Research interests</p>
           <h2 class="home-title" id="home-title">Machine Learning for Healthcare</h2>
           <p>I’m interested in using machine learning and optimization for medical image reconstruction and healthcare data analysis.</p>
-          <a class="feature-button" href="#research">Explore research</a>
+          <a class="feature-button" href="#publications">View publications</a>
         </header>
 
         <section class="service" aria-labelledby="work-title">
-          <h3 id="work-title">Research and Projects</h3>
+          <h3 id="work-title">Publications and Projects</h3>
           <ul class="service-list">
             <li>
-              <a class="service-item" href="#research">
+              <a class="service-item" href="#publications">
                 <img src="./assets/images/icon-design.svg" width="38" height="38" alt="">
                 <div>
-                  <h4>Research</h4>
-                  <p>Machine learning and optimization for medical imaging and healthcare data.</p>
+                  <h4>Publications</h4>
+                  <p>Journal and conference papers on machine learning, healthcare, and control.</p>
                 </div>
               </a>
             </li>
@@ -89,7 +89,7 @@
                 <img src="./assets/images/icon-dev.svg" width="38" height="38" alt="">
                 <div>
                   <h4>Projects</h4>
-                  <p>Model predictive control and sensor-based state estimation in robotics.</p>
+                  <p>A personal website and a MATLAB tool for working with motion-tracking data.</p>
                 </div>
               </a>
             </li>
@@ -97,36 +97,55 @@
         </section>
       </article>
 
-      <article class="page" id="research" data-page aria-labelledby="research-title">
+      <article class="page" id="publications" data-page aria-labelledby="publications-title">
         <header class="page-intro">
-          <h2 class="article-title" id="research-title">Research</h2>
-          <p>My research interests bring together operations research, machine learning, and control.</p>
+          <h2 class="article-title" id="publications-title">Publications</h2>
+          <p>Selected journal and conference papers.</p>
         </header>
-        <ul class="research-list">
-          <li>
-            <h3>Medical Image Reconstruction</h3>
-            <p>I’m interested in how learning-based models and mathematical optimization can be used together for image reconstruction.</p>
-          </li>
-          <li>
-            <h3>Healthcare Data Analysis</h3>
-            <p>I’m interested in using data-driven models to analyze healthcare data and support decision-making.</p>
-          </li>
-        </ul>
+        <section class="publication-year" aria-labelledby="papers-2026">
+          <h3 id="papers-2026">2026</h3>
+          <ul class="publication-list">
+            <li>
+              <h4><a href="https://doi.org/10.1016/j.commatsci.2026.115070">Physics-guided fully convolutional spatiotemporal learning toward digital-twin-enabled microstructure evolution prediction</a></h4>
+              <p>Michael Trimboli, <strong>Wenxi Liu</strong>, and Xianqi Li</p>
+              <cite>Computational Materials Science</cite>
+              <p>We used a physical model of phase separation to guide a neural network’s forecasts of how a material’s internal structure changes over time.</p>
+            </li>
+            <li>
+              <h4><a href="https://doi.org/10.1007/s10278-026-01908-0">Recent Advances in Generative AI for Healthcare Applications</a></h4>
+              <p>Yasin Shokrollahi, Jose Colmenarez, <strong>Wenxi Liu</strong>, Sahar Yarmohammadtoosky, Matthew M. Nikahd, Pengfei Dong, Xianqi Li, and Linxia Gu</p>
+              <cite>Journal of Imaging Informatics in Medicine</cite>
+              <p>We reviewed how diffusion models and transformers are used in medical imaging, clinical documentation, and drug design.</p>
+            </li>
+            <li>
+              <h4><a href="https://isaim2026.cs.ou.edu/papers.html">Integrating Learned Residual Dynamics with Model Predictive Control</a></h4>
+              <p><strong>Wenxi Liu</strong>, Sirani M. Perera, Aaron Welters, and Xianqi Li</p>
+              <cite>International Symposium on Artificial Intelligence and Mathematics (ISAIM)</cite>
+              <p>We studied how a controller can use data to account for dynamics that its model misses.</p>
+            </li>
+          </ul>
+        </section>
       </article>
 
       <article class="page" id="projects" data-page aria-labelledby="projects-title">
         <header class="page-intro">
           <h2 class="article-title" id="projects-title">Projects</h2>
-          <p>Selected work from my background in aerospace engineering and robotics.</p>
         </header>
         <div class="project-list">
           <section class="project-item">
-            <h3>Learning-Based Model Predictive Control</h3>
-            <p>Combined neural-network system identification with model predictive control for quadrotors and evaluated the controller in simulation and lab experiments.</p>
+            <img class="project-preview" src="./assets/images/portfolio-preview.webp" width="720" height="400" alt="Homepage preview showing the profile sidebar and research introduction.">
+            <div class="project-copy">
+              <h3>Personal Portfolio</h3>
+              <p>I adapted the vCard template to put my papers and projects in one place. The site runs on GitHub Pages with plain HTML, CSS, and JavaScript.</p>
+              <a href="https://github.com/liu1223wenxi/liu1223wenxi.github.io">View source on GitHub</a>
+            </div>
           </section>
           <section class="project-item">
-            <h3>Sensor-Based State Estimation</h3>
-            <p>Developed learning-based models to estimate navigation states from recorded sensor data and tested the models in simulated environments.</p>
+            <img class="project-preview" src="./assets/images/coordinate-frames.png" width="720" height="400" alt="Diagram of one point measured from two different coordinate frames.">
+            <div class="project-copy">
+              <h3>Motion-Tracking Coordinate Transform</h3>
+              <p>At Florida Tech’s Autonomy Lab, I wrote MATLAB code to convert tracking measurements from the sensor’s coordinate frame into the frame used by our system.</p>
+            </div>
           </section>
         </div>
       </article>

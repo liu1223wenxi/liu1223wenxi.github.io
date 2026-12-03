@@ -232,7 +232,7 @@ a { color: var(--ink); text-underline-offset: 0.24em; }
 }
 
 .feature-button:hover { background: var(--accent-hover); }
-.service, .research-list, .project-list, .education, .about-activities { margin-top: clamp(1.6rem, 4vw, 2.5rem); }
+.service, .publication-year, .project-list, .education, .about-activities { margin-top: clamp(1.6rem, 4vw, 2.5rem); }
 .page h3 { font-size: clamp(1.45rem, 3vw, 1.9rem); letter-spacing: -0.025em; }
 .service-list, .project-list, .about-activities { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.85rem; }
 .service-list { margin-top: 0.85rem; }
@@ -258,9 +258,29 @@ a { color: var(--ink); text-underline-offset: 0.24em; }
 .service-item:hover h4 { text-decoration: underline; }
 .service-item img { display: block; }
 .service-item h4 { font-size: 1.38rem; }
-.service-item p, .project-item p, .research-list p, .activity-card p { margin-top: 0.4rem; color: var(--muted); }
-.research-list li { padding-block: 1rem; border-top: 1px solid var(--line); }
-.research-list p { max-width: 58ch; }
+.service-item p, .project-item p, .activity-card p { margin-top: 0.4rem; color: var(--muted); }
+
+.publication-year {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.85rem clamp(1rem, 3vw, 2.3rem);
+  border-top: 1px solid var(--line);
+  padding-top: 1rem;
+}
+.publication-year > h3 { color: var(--accent-text); }
+.publication-list { display: grid; gap: 1.4rem; }
+.publication-list li + li { border-top: 1px solid var(--line); padding-top: 1.3rem; }
+.publication-list h4 { font-size: clamp(1.25rem, 2.4vw, 1.6rem); line-height: 1.22; }
+.publication-list a, .project-copy a { text-decoration-color: var(--blue); text-decoration-thickness: 1px; }
+.publication-list a:hover, .project-copy a:hover { color: var(--accent-text); }
+.publication-list p { margin-top: 0.5rem; color: var(--muted); }
+.publication-list strong { color: var(--ink); }
+.publication-list cite { display: block; color: var(--blue); font-size: 0.94rem; }
+
+.project-item { padding: 0; overflow: hidden; }
+.project-preview { display: block; width: 100%; height: auto; border-bottom: 1px solid var(--line); }
+.project-copy { padding: clamp(1rem, 2vw, 1.3rem); }
+.project-copy a { display: inline-block; margin-top: 0.8rem; }
 
 .education {
   padding: clamp(1rem, 3vw, 1.55rem);
@@ -327,10 +347,10 @@ a { color: var(--ink); text-underline-offset: 0.24em; }
     box-shadow: 0 -3px 18px rgb(0 0 0 / 32%);
   }
 
-  .navbar-list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); padding: 0; }
-  .navbar-link { padding-inline: 0.04rem; font-size: 0.875rem; text-align: center; }
+  .navbar-list { display: flex; justify-content: space-evenly; padding: 0; }
+  .navbar-link { padding-inline: 0.12rem; font-size: clamp(0.75rem, 3.5vw, 0.875rem); text-align: center; }
   .navbar-link:focus-visible { outline-offset: -4px; }
-  .service-list, .project-list, .about-activities, .timeline-item { grid-template-columns: 1fr; }
+  .service-list, .project-list, .about-activities, .timeline-item, .publication-year { grid-template-columns: 1fr; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
