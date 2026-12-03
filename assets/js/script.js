@@ -35,3 +35,29 @@ function showPageForHash() {
 if (window.matchMedia('(max-width: 56rem)').matches) profileDetails.open = false;
 window.addEventListener('hashchange', showPageForHash);
 showPageForHash();
+
+for (const citation of document.querySelectorAll('.citation')) {
+  const code = citation.querySelector('code');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = 'Copy BibTeX';
+  const status = document.createElement('span');
+  status.className = 'copy-status';
+  status.setAttribute('role', 'status');
+  citation.append(button, status);
+
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(code.textContent);
+      status.textContent = 'Copied.';
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(code);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      status.textContent = 'Text selected. Use your device’s Copy command.';
+    }
+  });
+  citation.addEventListener('toggle', () => { status.textContent = ''; });
+}

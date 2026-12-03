@@ -35,7 +35,7 @@ h1, h2, h3, h4 {
 }
 
 a { color: var(--ink); text-underline-offset: 0.24em; }
-:is(a, summary):focus-visible { outline: 2px solid var(--accent-text); outline-offset: 3px; }
+:is(a, summary, button):focus-visible { outline: 2px solid var(--accent-text); outline-offset: 3px; }
 [hidden] { display: none !important; }
 
 .skip-link {
@@ -276,6 +276,33 @@ a { color: var(--ink); text-underline-offset: 0.24em; }
 .publication-list p { margin-top: 0.5rem; color: var(--muted); }
 .publication-list strong { color: var(--ink); }
 .publication-list cite { display: block; color: var(--blue); font-size: 0.94rem; }
+
+.scholar-metrics { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.4rem 1.3rem; margin-top: 1.3rem; }
+.scholar-metrics strong { color: var(--accent-text); font: 500 1.9rem/1 var(--display); }
+.scholar-metrics a { color: var(--blue); }
+.metrics-date { display: block; margin-top: 0.5rem; color: var(--muted); }
+.citation { margin-top: 0.8rem; }
+.citation summary, .citation button {
+  width: fit-content;
+  padding: 0.25rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 0.45rem;
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
+  font: 600 0.9rem/1.6 var(--body);
+}
+.citation :is(summary, button):hover { border-color: var(--blue); }
+.citation pre {
+  margin: 0.65rem 0;
+  padding: 0.85rem;
+  border-inline-start: 2px solid var(--blue);
+  background: var(--canvas);
+  font-size: 0.86rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.copy-status { margin-inline-start: 0.6rem; color: var(--muted); font-size: 0.88rem; }
 
 .project-item { padding: 0; overflow: hidden; }
 .project-preview { display: block; width: 100%; height: auto; border-bottom: 1px solid var(--line); }
