@@ -292,8 +292,6 @@ a { color: var(--ink); text-underline-offset: 0.24em; }
 .project-figure-link { position: relative; margin-inline-start: 0.6rem; }
 .reader-preview-link { display: block; }
 .reader-preview-link:focus-visible { outline-offset: -3px; }
-.screenshot-credit { display: block; margin-top: 0.85rem; color: var(--muted); }
-.screenshot-credit a { display: inline; margin: 0; }
 
 .education {
   padding: clamp(1rem, 3vw, 1.55rem);
