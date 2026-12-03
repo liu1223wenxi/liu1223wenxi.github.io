@@ -1,22 +1,23 @@
 /* Profile card and content layout adapted from vCard (codewithsadee, 2022). See LICENSE. */
 
 :root {
-  color-scheme: light;
+  color-scheme: dark;
   --white: #fff;
-  --green: #3a6341;
-  --paper: #e8ebe4;
-  --blue: #5a7d9e;
+  --canvas: #0d0d0d;
+  --surface: #181a19;
+  --paper: #242925;
+  --blue: #93afc9;
   --accent: #c45135;
   --accent-hover: #a6402a;
-  --accent-soft: #faf0eb;
-  --ink: #29352d;
-  --muted: #526255;
-  --line: #d6ddd4;
+  --accent-text: #f4947d;
+  --ink: #f6f7f5;
+  --muted: #c7ccc7;
+  --line: #383f39;
   --radius: 1.25rem;
-  --shadow: 0 12px 36px rgb(41 53 45 / 8%);
+  --shadow: 0 12px 36px rgb(0 0 0 / 38%);
   --display: 'Source Serif 4', Georgia, serif;
   --body: Inter, system-ui, sans-serif;
-  background: var(--white);
+  background: var(--canvas);
   color: var(--ink);
   font-family: var(--body);
 }
@@ -27,14 +28,14 @@ h1, h2, h3, h4, p, ul { margin: 0; }
 ul { list-style: none; padding: 0; }
 
 h1, h2, h3, h4 {
-  color: var(--green);
+  color: var(--ink);
   font-family: var(--display);
   font-weight: 500;
   line-height: 1.12;
 }
 
-a { color: var(--green); text-underline-offset: 0.24em; }
-:is(a, summary):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+a { color: var(--ink); text-underline-offset: 0.24em; }
+:is(a, summary):focus-visible { outline: 2px solid var(--accent-text); outline-offset: 3px; }
 [hidden] { display: none !important; }
 
 .skip-link {
@@ -44,7 +45,7 @@ a { color: var(--green); text-underline-offset: 0.24em; }
   z-index: 5;
   padding: 0.5rem 0.8rem;
   transform: translateY(calc(-100% - 1.25rem));
-  background: var(--white);
+  background: var(--surface);
 }
 
 .skip-link:focus { transform: none; }
@@ -62,7 +63,7 @@ a { color: var(--green); text-underline-offset: 0.24em; }
   min-width: 0;
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: var(--white);
+  background: var(--surface);
   box-shadow: var(--shadow);
 }
 
@@ -88,7 +89,7 @@ a { color: var(--green); text-underline-offset: 0.24em; }
   place-items: center;
   border-radius: 1.35rem;
   background: var(--paper);
-  color: var(--green);
+  color: var(--ink);
   font: 500 clamp(2rem, 4vw, 3.2rem)/1 var(--display);
   letter-spacing: -0.05em;
 }
@@ -101,7 +102,7 @@ a { color: var(--green); text-underline-offset: 0.24em; }
   padding: 0.26rem 0.65rem;
   border-radius: 0.45rem;
   background: var(--paper);
-  color: var(--green);
+  color: var(--ink);
   font-size: 0.9375rem;
   font-weight: 600;
 }
@@ -111,7 +112,7 @@ a { color: var(--green); text-underline-offset: 0.24em; }
 .sidebar-details summary {
   width: fit-content;
   padding-block: 0.7rem;
-  color: var(--green);
+  color: var(--ink);
   cursor: pointer;
   font-size: 0.9375rem;
   font-weight: 600;
@@ -163,17 +164,17 @@ a { color: var(--green); text-underline-offset: 0.24em; }
   min-height: 2.95rem;
   padding: 0.75rem clamp(0.6rem, 1.5vw, 1.15rem) 0.65rem;
   border-bottom: 2px solid transparent;
-  color: var(--green);
+  color: var(--ink);
   font-size: 0.9375rem;
   font-weight: 600;
   text-decoration: none;
 }
 
-.navbar-link:hover { background: rgb(255 255 255 / 64%); }
+.navbar-link:hover { background: rgb(255 255 255 / 7%); }
 
 .navbar-link[aria-current='location'] {
   border-color: var(--accent);
-  color: var(--accent-hover);
+  color: var(--accent-text);
 }
 
 .page { padding: clamp(1.3rem, 4vw, 3.1rem); }
@@ -196,7 +197,7 @@ a { color: var(--green); text-underline-offset: 0.24em; }
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  color: var(--green);
+  color: var(--ink);
   font-size: 0.875rem;
   font-weight: 650;
 }
@@ -241,7 +242,7 @@ a { color: var(--green); text-underline-offset: 0.24em; }
   padding: clamp(0.8rem, 2vw, 1.25rem);
   border: 1px solid var(--line);
   border-radius: 0.85rem;
-  background: color-mix(in srgb, var(--paper) 43%, var(--white));
+  background: color-mix(in srgb, var(--paper) 65%, var(--surface));
 }
 
 .service-item {
@@ -323,7 +324,7 @@ a { color: var(--green); text-underline-offset: 0.24em; }
     padding-bottom: env(safe-area-inset-bottom, 0px);
     border: 1px solid var(--line);
     border-radius: 0.85rem 0.85rem 0 0;
-    box-shadow: 0 -3px 18px rgb(41 53 45 / 8%);
+    box-shadow: 0 -3px 18px rgb(0 0 0 / 32%);
   }
 
   .navbar-list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); padding: 0; }
